@@ -22,6 +22,36 @@ Works seamlessly with **OBS**, Zoom, Telegram, Twitch, YouTube and virtual camer
 ### 🎬 Watch Demo Videos
 
 <p align="center">
+  <a href="https://www.youtube.com/watch?v=aeNFvdZdAc8">
+    <img src="https://img.youtube.com/vi/aeNFvdZdAc8/hqdefault.jpg" width="31%" alt="New Demo 1">
+  </a>
+  &nbsp;
+  <a href="https://www.youtube.com/watch?v=wXI8GJnGSRg">
+    <img src="https://img.youtube.com/vi/wXI8GJnGSRg/hqdefault.jpg" width="31%" alt="New Demo 2">
+  </a>
+  &nbsp;
+  <a href="https://www.youtube.com/watch?v=4aE0myAPAoU">
+    <img src="https://img.youtube.com/vi/4aE0myAPAoU/hqdefault.jpg" width="31%" alt="New Demo 3">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=aeNFvdZdAc8">
+    <img src="https://img.shields.io/badge/%E2%96%B6%20Watch-FF0000?style=flat-square&logo=youtube" alt="Watch">
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.youtube.com/watch?v=wXI8GJnGSRg">
+    <img src="https://img.shields.io/badge/%E2%96%B6%20Watch-FF0000?style=flat-square&logo=youtube" alt="Watch">
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.youtube.com/watch?v=4aE0myAPAoU">
+    <img src="https://img.shields.io/badge/%E2%96%B6%20Watch-FF0000?style=flat-square&logo=youtube" alt="Watch">
+  </a>
+</p>
+
+<br>
+
+<p align="center">
   <a href="https://www.youtube.com/watch?v=2k3spTB6YAA">
     <img src="https://img.youtube.com/vi/2k3spTB6YAA/hqdefault.jpg" width="48%" alt="Latest Demo">
   </a>
